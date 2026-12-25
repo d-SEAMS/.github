@@ -20,6 +20,6 @@ guests, for LAMMPS, GROMACS and ASE trajectories.
 | [wiki](https://wiki.dseams.info) | worked examples for every front end | [wiki.dseams.info](https://wiki.dseams.info) |
 | [dseams.info](https://dseams.info) | the suite map | [dseams.info](https://dseams.info) |
 
-The current engine release is `seams-core` 2.20.3 (with `linkcell` 0.8.8 and `rgsafemath` 0.9.0, both required); each language binding releases under the `seams-core` version it builds against. `dseams-plumed` 0.5.6 and `dseams2_repro` 2.12.0 have their own version numbers.
+The current engine release is `seams-core` 2.20.4 (with `linkcell` 0.8.8 and `rgsafemath` 0.9.0, both required); each language binding releases under the `seams-core` version it builds against. `dseams-plumed` 0.5.6 and `dseams2_repro` 2.12.0 have their own version numbers.
 
 Cite the d-SEAMS paper (Goswami, Goswami and Singh, *J. Chem. Inf. Model.* 2020, [10.1021/acs.jcim.0c00031](https://doi.org/10.1021/acs.jcim.0c00031)) and the release tag you used; `seams-core`, all language bindings, `dseams-plumed`, `linkcell`, and `dseams2_repro` carry a `CITATION.cff`.
